@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Kostiantyn Kartamyshev",
-    "label": "Javascript Developer",
+    "label": "Fullstack Developer (Frontend Leaning)",
     "picture": "assets/picture.jpg",
     "email": "kartamyshev.k@gmail.com",
     "phone": "+31 63 932 77 24",
     "website": "http://kartamyshev.github.io/blog",
-    "summary": "Senior JavaScript Engineer with over {n} years of experience in web development. Born and raised in Ukraine, reside in The Netherlands since 2018, now hold Dutch citizenship.\n\n My main strength lies in Frontend development with focus on TypeScript and React, but I have experience with other frameworks and libraries (Angular, Vue, web components etc), Python and Node.js. Dedicated and passionate about building high-quality, scalable, and maintainable applications for the business having customer problem in mind. I thrive in a challenging fast paced environment where I can enhance my skills further. Highly collaborative, I get energized from working as a part of a scrum team and by coaching less senior team members.",
+    "summary": "Senior Fullstack Developer with over {n} years of experience in web development.\n\n My strengths lie in Frontend development with TypeScript, React, and Vue. I have experience with other frameworks and libraries (Angular, web components etc), Python, PHP and Node.js. I use Claude Code and Codex daily to support development. I build scalable, maintainable applications with a focus on user needs and enjoy collaborating with teams and mentoring less experienced developers.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -39,7 +39,7 @@
   "work": [
     {
       "name": "Sera",
-      "position": "Senior Frontend developer",
+      "position": "Frontend Leaning Fullstack Developer",
       "url": "https://sera.nl/",
       "startDate": "2026-01-02",
       "summary": "Whether it's sports & recreation, education, rentals, or local media – SERA creates software that drives organizations forward. We combine technology with marketing and consulting, so you not only work more efficiently but also create space for growth.",
@@ -174,16 +174,16 @@
       "name": "JavaScript / TypeScript",
       "level": "Advanced",
       "keywords": [
-        "React", 
-        "Angular", 
-        "Vue", 
-        "Redux", 
-        "MobX", 
+        "React",
+        "Angular",
+        "Vue",
+        "Redux",
+        "MobX",
         "Node.js",
-        "Webpack", 
-        "vite", 
-        "React Query", 
-        "Lodash", 
+        "Webpack",
+        "vite",
+        "React Query",
+        "Lodash",
         "Ramda"
       ]
     },
@@ -191,11 +191,11 @@
       "name": "Layout",
       "level": "Advanced",
       "keywords": [
-        "HTML", 
-        "CSS", 
+        "HTML",
+        "CSS",
         "Tailwind CSS",
-        "Less", 
-        "SASS", 
+        "Less",
+        "SASS",
         "Stylus",
         "HAML, Pug (Jade)"
       ]
@@ -204,7 +204,7 @@
       "name": "CI/CD",
       "level": "Intermediate",
       "keywords": [
-        "GitLab CI/CD", 
+        "GitLab CI/CD",
         "Jenkins"
       ]
     },
